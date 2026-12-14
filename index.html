@@ -13,7 +13,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     <style>
         :root {
             --bg: #0b0b10;
@@ -275,25 +275,6 @@
             border-radius: 32px;
             border: 1px solid rgba(255,255,255,0.12);
         }
-        .float-card {
-            position: absolute;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            padding: 10px 16px;
-            border-radius: 14px;
-            background: rgba(18, 18, 26, 0.85);
-            backdrop-filter: blur(10px);
-            -webkit-backdrop-filter: blur(10px);
-            border: 1px solid var(--border);
-            font-size: 13px;
-            font-weight: 500;
-            white-space: nowrap;
-        }
-        .float-card i { color: var(--accent); }
-        .float-card.fc1 { bottom: 28px; left: -40px; }
-        .float-card.fc2 { top: 28px; right: -30px; }
-        .float-card.fc2 i { color: var(--accent-2); }
 
         .scroll-hint {
             position: absolute;
@@ -566,8 +547,6 @@
             .hero .role { margin-left: auto; margin-right: auto; }
             .hero .cta, .hero .socials { justify-content: center; }
             .avatar-wrap { order: -1; }
-            .float-card.fc1 { left: -10px; }
-            .float-card.fc2 { right: -10px; }
             .scroll-hint { display: none; }
         }
         @media (max-width: 720px) {
@@ -643,8 +622,6 @@
             </div>
             <div class="avatar-wrap reveal">
                 <img src="https://i.hizliresim.com/ba7g7le.jpg" alt="Serdar Bayram" class="avatar">
-                <div class="float-card fc1"><i class="fas fa-cube"></i> 3D Modelleme & Render</div>
-                <div class="float-card fc2"><i class="fas fa-gamepad"></i> Game Dev</div>
             </div>
         </div>
         <a href="#hakkimda" class="scroll-hint" aria-label="Aşağı kaydır"><span></span></a>
